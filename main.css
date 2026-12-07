@@ -1,0 +1,150 @@
+/*Общие настройки глав страницы*/
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff5e6;
+  color: #2b2b2b;
+}
+
+/*Шапка*/
+#top-header {
+  font-family: Verdana, Arial, sans-serif;
+  background-color: #b22222;
+  color: #ffffff;
+  padding: 15px 0;
+  text-align: center;
+  border-bottom: 4px solid #d35400;
+}
+
+#top-header h1 {
+  margin: 0 0 12px 0;
+  font-size: 28px;
+  line-height: 34px;
+}
+
+/*Кнопки навигации*/
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 8px;
+}
+
+nav a:link,
+nav a:visited {
+  display: inline-block;
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 20px;
+  padding: 6px 14px;
+}
+
+nav a:hover {
+  color: #ffcc00;
+  text-decoration: underline;
+}
+
+nav a:active {
+  color: #ff6600;
+}
+
+nav a.active {
+  background-color: #d35400;
+  color: #ffffff;
+}
+
+main {
+  width: 850px;
+  margin: 30px auto;
+}
+
+/* Главный блок*/
+#banner {
+  background-color: #ffffff;
+  border: 2px solid #d35400;
+  padding: 30px 35px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+#banner h2 {
+  color: #b22222;
+  font-size: 28px;
+  margin-top: 0;
+}
+
+#banner p {
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 12px 0;
+}
+
+.highlight {
+  color: #b22222;
+  font-weight: bold;
+}
+
+/*Кнопка перехода к заказу*/
+#order-btn:link,
+#order-btn:visited,
+#order-btn:hover,
+#order-btn:active {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: #d35400;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/*Три вертикальныз блока на глав странице*/
+.info-blocks {
+  display: flex;
+  justify-content: space-between;
+}
+
+.info-card {
+  width: 272px;
+  min-height: 250px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border: 1px solid #e0c3a0;
+  padding: 20px;
+}
+
+.info-card h3 {
+  color: #d35400;
+  margin: 0 0 12px 0;
+}
+
+.info-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 10px 0;
+}
+
+/*Самый нижний блок*/
+footer {
+  font-family: Verdana, Arial, sans-serif;
+  background-color: #333333;
+  color: #cccccc;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 0;
+}

@@ -1,0 +1,226 @@
+/*Общие настройки внутр страниц*/
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Verdana, Arial, sans-serif;
+  background-color: #efefef;
+  color: #333333;
+}
+
+/*Шапка внутр страниц*/
+header {
+  background-color: #333333;
+  color: #ffffff;
+  padding: 15px 0;
+  text-align: center;
+  border-bottom: 4px solid #c0392b;
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+  font-size: 28px;
+  line-height: 34px;
+}
+
+/*Кнопки навигации*/
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 8px;
+}
+
+nav a:link,
+nav a:visited {
+  display: inline-block;
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 20px;
+  padding: 6px 14px;
+}
+
+nav a:hover {
+  color: #ffcc00;
+  text-decoration: underline;
+}
+
+nav a:active {
+  color: #ff6600;
+}
+
+nav a.active {
+  background-color: #c0392b;
+  color: #ffffff;
+}
+
+/*Основной контейнер страницы*/
+#content {
+  width: 760px;
+  margin: 25px auto;
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border: 1px solid #cccccc;
+}
+
+#content h2 {
+  color: #c0392b;
+  margin-top: 0;
+  border-bottom: 2px solid #eeeeee;
+  padding-bottom: 8px;
+}
+
+/*Ссылки внутри текста*/
+#content a:link {
+  color: #c0392b;
+}
+
+#content a:visited {
+  color: #7b241c;
+}
+
+#content a:hover {
+  text-decoration: none;
+  color: #e67e22;
+}
+
+/*Карточки пицц на странице меню*/
+.pizza-card {
+  border: 1px solid #dddddd;
+  background-color: #fafafa;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.pizza-card h3 {
+  margin: 0 0 8px 0;
+  color: #222222;
+}
+
+.ingredients {
+  font-size: 14px;
+  color: #555555;
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 16px;
+  margin: 8px 0 0 0;
+}
+
+.price span {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.bottom-link {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+/*Оформление формы заказа*/
+#order-form {
+  margin-top: 20px;
+}
+
+.form-row {
+  margin-bottom: 15px;
+}
+
+.form-row label,
+.form-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.form-row .inline-label {
+  display: inline-block;
+  font-weight: normal;
+  margin-right: 15px;
+}
+
+#order-form input[type="text"],
+#order-form input[type="tel"],
+#order-form select,
+#order-form textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #bbbbbb;
+  box-sizing: border-box;
+}
+
+#submit-btn {
+  background-color: #c0392b;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#submit-btn:hover {
+  background-color: #a93226;
+}
+
+#submit-btn:active {
+  background-color: #7b241c;
+}
+
+/*Страница контактов*/
+.contacts-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.contact-box {
+  flex: 1;
+  background-color: #f9f9f9;
+  border-left: 4px solid #c0392b;
+  padding: 15px;
+}
+
+.contact-box h3 {
+  margin-top: 0;
+  color: #333333;
+}
+
+.contact-box ul {
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+.bold-text {
+  font-weight: bold;
+}
+
+#phone-number {
+  color: #c0392b;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/*Нижний блок*/
+footer {
+  background-color: #333333;
+  color: #cccccc;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 0;
+}
